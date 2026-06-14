@@ -147,7 +147,7 @@ def visualize_traffic(df):
     plt.show()
 
 if __name__ == "__main__":
-    df = parse_pcap("data/http.pcap")
+    df = parse_pcap("data/test_attack.pcap")
 
     print(df)
     print(f"\nTotal packets parsed: {len(df)}")
