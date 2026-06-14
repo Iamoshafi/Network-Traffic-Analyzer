@@ -1,0 +1,4 @@
+venv/
+*.pcap
+*.cap
+__pycache__/
